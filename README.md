@@ -2,8 +2,7 @@
 <i> Made during an internship for iCube in Strasbourg, FR. The full report in French is available here : https://drive.google.com/file/d/1kkyCruqZeHsG30pGX1YvkyuHXZfx-BOf/</i>
 ## Project Information
 
-Clusters-Features is a project for developing
-and organizing useful software features.
+Project documentation is maintained to help contributors understand the repository and its features.
 
 ## Contributions
 
